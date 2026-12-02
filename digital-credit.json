@@ -1,25 +1,23 @@
 {
   "schema": "timehodler_digital_credit_v1",
-  "generatedAtUtc": "2026-12-03T00:00:00Z",
+  "generatedAtUtc": "2026-12-02T23:53:17.799Z",
   "source": "sec_edgar_8k",
   "sourceName": "SEC EDGAR 8-K (Strategy ATM update, Strive)",
   "asOfDate": "2026-11-30",
-  "seeded": true,
-  "seedNote": "Seeded from Strategy 8-K 0001193125-26-480940 + Strive 8-K 0001628280-26-076123 (both 2026-11-30). Replaced by the first fetch:weekly run.",
   "hero": {
     "btcBoughtThisWeek": 1195,
     "usdIntoBtcMillions": 71.5,
     "usdIntoStrcBuybackMillions": 227.1,
     "weekStart": "November 23, 2026",
     "weekEnd": "November 29, 2026",
-    "weekLabel": "week to 2026-11-29",
+    "weekLabel": "week to November 29, 2026",
     "filingRef": "Strategy 8-K 0001193125-26-480940 (2026-11-30)"
   },
   "cards": {
     "strc": {
       "btcPerShare": 0.011654,
       "sharesOutstanding": 73152666,
-      "sharesOutstandingNote": "852,500 / 0.011654 (site value, PR #52). Not stated in the 8-K; refresh from the 10-Q when it changes.",
+      "sharesOutstandingNote": "kept from previous file — not stated in the 8-K; update from the 10-Q when it changes",
       "strategyTotalBtc": 852500,
       "asOfDate": "2026-11-30"
     },
@@ -29,7 +27,7 @@
       "filingRef": "Strive 8-K 0001628280-26-076123"
     },
     "sats": {
-      "dividendRatePct": 15.0,
+      "dividendRatePct": 15,
       "asOfDate": "2026-11-30",
       "filingRef": "Strive 8-K 0001628280-26-076123"
     }

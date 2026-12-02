@@ -1,17 +1,15 @@
 {
   "schema": "timehodler_treasury_v1",
-  "generatedAtUtc": "2026-12-03T00:00:00Z",
-  "source": "site_production_seed",
-  "sourceName": "Seeded from production /treasury/companies (2026-12-03); MSTR/ASST verified vs SEC EDGAR 8-K",
+  "generatedAtUtc": "2026-12-02T23:53:17.541Z",
+  "source": "sec_edgar_8k+bitcointreasuries_net",
+  "sourceName": "SEC EDGAR 8-K (Strategy, Strive) + bitcointreasuries.net (others)",
   "asOfDate": "2026-11-30",
-  "seeded": true,
-  "seedNote": "Starting list only. fetch:weekly refreshes MSTR/ASST from 8-K and the rest from bitcointreasuries.net when reachable.",
   "companies": [
     {
       "ticker": "MSTR",
       "name": "Strategy",
       "btc": 852500,
-      "asOfDate": "2026-11-29",
+      "asOfDate": "2026-11-30",
       "source": "sec_edgar_8k",
       "filingRef": "8-K 0001193125-26-480940 (2026-11-30)"
     },
@@ -33,7 +31,7 @@
       "ticker": "ASST",
       "name": "Strive",
       "btc": 43452,
-      "asOfDate": "2026-11-27",
+      "asOfDate": "2026-11-30",
       "source": "sec_edgar_8k",
       "filingRef": "8-K 0001628280-26-076123 (2026-11-30)"
     },
