@@ -1,24 +1,24 @@
 {
   "schema": "timehodler_health_v1",
-  "generatedAtUtc": "2026-12-02T23:53:18.267Z",
+  "generatedAtUtc": "2026-12-02T23:55:03.410Z",
   "seeded": true,
   "feeds": {
     "etf-holdings": {
       "status": "ok",
-      "lastCheckUtc": "2026-12-02T23:36:19.834Z",
-      "lastSuccessUtc": "2026-12-02T23:36:19.834Z",
+      "lastCheckUtc": "2026-12-02T23:54:48.979Z",
+      "lastSuccessUtc": "2026-12-02T23:54:48.979Z",
       "asOfDate": "2026-12-01"
     },
     "etf-flows": {
       "status": "error",
-      "lastCheckUtc": "2026-12-02T23:36:32.234Z",
+      "lastCheckUtc": "2026-12-02T23:55:01.583Z",
       "asOfDate": "2026-12-01",
       "error": "fetch failed"
     },
     "onchain": {
       "status": "ok",
-      "lastCheckUtc": "2026-12-02T23:36:33.417Z",
-      "lastSuccessUtc": "2026-12-02T23:36:33.417Z",
+      "lastCheckUtc": "2026-12-02T23:55:03.409Z",
+      "lastSuccessUtc": "2026-12-02T23:55:03.409Z",
       "asOfDate": "2026-12-02"
     },
     "treasury": {
