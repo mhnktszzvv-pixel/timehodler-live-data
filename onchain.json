@@ -1,6 +1,6 @@
 {
   "schema": "timehodler_onchain_v1",
-  "generatedAtUtc": "2026-12-02T23:34:51.322Z",
+  "generatedAtUtc": "2026-12-02T23:36:33.416Z",
   "source": "bitview_space+mempool_space",
   "sourceName": "Bitview (Bitcoin Research Kit) + mempool.space",
   "asOfDate": "2026-12-02",
