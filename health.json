@@ -1,0 +1,50 @@
+{
+  "schema": "timehodler_health_v1",
+  "generatedAtUtc": "2026-12-02T23:34:51.323Z",
+  "seeded": true,
+  "feeds": {
+    "etf-holdings": {
+      "status": "ok",
+      "lastCheckUtc": "2026-12-02T23:34:37.482Z",
+      "lastSuccessUtc": "2026-12-02T23:34:37.482Z",
+      "asOfDate": "2026-12-01"
+    },
+    "etf-flows": {
+      "status": "error",
+      "lastCheckUtc": "2026-12-02T23:34:49.990Z",
+      "asOfDate": "2026-12-01",
+      "error": "fetch failed"
+    },
+    "onchain": {
+      "status": "ok",
+      "lastCheckUtc": "2026-12-02T23:34:51.323Z",
+      "lastSuccessUtc": "2026-12-02T23:34:51.323Z",
+      "asOfDate": "2026-12-02"
+    },
+    "treasury": {
+      "status": "stale",
+      "lastCheckUtc": "2026-12-03T00:00:00Z",
+      "note": "seeded; awaiting first fetcher run"
+    },
+    "digital-credit": {
+      "status": "stale",
+      "lastCheckUtc": "2026-12-03T00:00:00Z",
+      "note": "seeded; awaiting first fetcher run"
+    },
+    "dca": {
+      "status": "stale",
+      "lastCheckUtc": "2026-12-03T00:00:00Z",
+      "note": "seeded; awaiting first fetcher run"
+    },
+    "governments": {
+      "status": "stale",
+      "lastCheckUtc": "2026-12-03T00:00:00Z",
+      "note": "seeded; awaiting first fetcher run"
+    },
+    "top-holders": {
+      "status": "stale",
+      "lastCheckUtc": "2026-12-03T00:00:00Z",
+      "note": "seeded; awaiting first fetcher run"
+    }
+  }
+}

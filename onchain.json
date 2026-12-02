@@ -1,0 +1,31 @@
+{
+  "schema": "timehodler_onchain_v1",
+  "generatedAtUtc": "2026-12-02T23:34:51.322Z",
+  "source": "bitview_space+mempool_space",
+  "sourceName": "Bitview (Bitcoin Research Kit) + mempool.space",
+  "asOfDate": "2026-12-02",
+  "valuation": {
+    "realizedPriceUsd": 52811.23,
+    "mvrv": 1.1177,
+    "mvrvZBitview": 0.2009,
+    "mvrvZDefinition": "bitview mvrv_z = (market_cap - realized_cap) / stddev(market_cap); NOT the site's displayed MVRV Z",
+    "wma200Usd": 68217.61,
+    "wma200Source": "snapshot.json (fetch:live)",
+    "asOfDate": "2026-12-02"
+  },
+  "holders": {
+    "recentlyMovedBtc": 6396733.77,
+    "inactive1yPlusBtc": 13723467.32,
+    "supply100PlusBtc": 12430061.68,
+    "asOfDate": "2026-12-02"
+  },
+  "supply": {
+    "tipHeight": 978537,
+    "circulatingSupply": 20120201.1,
+    "hashrateHs": 1.038587079082014e+21,
+    "difficulty": 145088938867954.28,
+    "nextRetargetHeight": 979776,
+    "remainingBlocksToRetarget": 1239,
+    "asOfDate": "2026-12-02"
+  }
+}

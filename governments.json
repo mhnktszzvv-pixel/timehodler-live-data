@@ -1,0 +1,53 @@
+{
+  "schema": "timehodler_governments_v1",
+  "generatedAtUtc": "2026-12-03T00:00:00Z",
+  "source": "site_production_seed",
+  "sourceName": "Seeded from production /treasury/governments (2026-12-03). Estimated \u2014 do not treat as fresh filings.",
+  "asOfDate": "2026-12-01",
+  "seeded": true,
+  "seedNote": "Starting values only (total 633,660 BTC, matches the Dec 3 audit sum). fetch:weekly checks monthly and updates only on a sourced change.",
+  "governments": [
+    {
+      "name": "United States",
+      "btc": 325000,
+      "estimated": true,
+      "asOfDate": "2026-04-30"
+    },
+    {
+      "name": "China",
+      "btc": 190000,
+      "estimated": true,
+      "asOfDate": "2024-12-31"
+    },
+    {
+      "name": "United Kingdom",
+      "btc": 61000,
+      "estimated": true,
+      "asOfDate": "2024-10-30"
+    },
+    {
+      "name": "Ukraine",
+      "btc": 46351,
+      "estimated": true,
+      "asOfDate": "2024-12-31"
+    },
+    {
+      "name": "El Salvador",
+      "btc": 7565,
+      "estimated": true,
+      "asOfDate": "2026-12-01"
+    },
+    {
+      "name": "Bhutan",
+      "btc": 3654,
+      "estimated": true,
+      "asOfDate": "2026-12-01"
+    },
+    {
+      "name": "Finland",
+      "btc": 90,
+      "estimated": true,
+      "asOfDate": "2024-12-31"
+    }
+  ]
+}

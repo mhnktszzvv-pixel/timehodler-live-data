@@ -1,0 +1,300 @@
+{
+  "schema": "timehodler_treasury_v1",
+  "generatedAtUtc": "2026-12-03T00:00:00Z",
+  "source": "site_production_seed",
+  "sourceName": "Seeded from production /treasury/companies (2026-12-03); MSTR/ASST verified vs SEC EDGAR 8-K",
+  "asOfDate": "2026-11-30",
+  "seeded": true,
+  "seedNote": "Starting list only. fetch:weekly refreshes MSTR/ASST from 8-K and the rest from bitcointreasuries.net when reachable.",
+  "companies": [
+    {
+      "ticker": "MSTR",
+      "name": "Strategy",
+      "btc": 852500,
+      "asOfDate": "2026-11-29",
+      "source": "sec_edgar_8k",
+      "filingRef": "8-K 0001193125-26-480940 (2026-11-30)"
+    },
+    {
+      "ticker": "3350",
+      "name": "Metaplanet",
+      "btc": 44000,
+      "asOfDate": "2026-09-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "XXI",
+      "name": "Twenty One Capital",
+      "btc": 43514,
+      "asOfDate": "2026-09-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "ASST",
+      "name": "Strive",
+      "btc": 43452,
+      "asOfDate": "2026-11-27",
+      "source": "sec_edgar_8k",
+      "filingRef": "8-K 0001628280-26-076123 (2026-11-30)"
+    },
+    {
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "btc": 34012,
+      "asOfDate": "2026-09-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "CEPO",
+      "name": "Bitcoin Standard Treasury Company",
+      "btc": 30021,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "GLXY",
+      "name": "Galaxy Digital Holdings Ltd",
+      "btc": 25723,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "BLSH",
+      "name": "Bullish",
+      "btc": 23300,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "btc": 18712,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global",
+      "btc": 17311,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "DJT",
+      "name": "Trump Media & Technology Group Corp.",
+      "btc": 14139,
+      "asOfDate": "2026-07-31",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "CLSK",
+      "name": "CleanSpark",
+      "btc": 13924,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "btc": 11509,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "RIOT",
+      "name": "Riot Platforms",
+      "btc": 11380,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "HUT",
+      "name": "Hut 8 Mining Corp",
+      "btc": 9314,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "XYZ",
+      "name": "Block",
+      "btc": 9117,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "ABTC",
+      "name": "American Bitcoin",
+      "btc": 8002,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "GDC",
+      "name": "GD Culture Group",
+      "btc": 7500,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "NXTT",
+      "name": "Next Technology Holding",
+      "btc": 5833,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "BRR",
+      "name": "ProCap Financial (formerly ProCap BTC)",
+      "btc": 5405,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "GEMI",
+      "name": "Gemini Space Station",
+      "btc": 4827,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "GME",
+      "name": "GameStop",
+      "btc": 4709,
+      "asOfDate": "2026-08-01",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "434",
+      "name": "Boyaa Interactive International Limited",
+      "btc": 4468,
+      "asOfDate": "2026-09-21",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "NAKA",
+      "name": "Nakamoto Inc (formerly KindlyMD)",
+      "btc": 4467,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "OBTC3",
+      "name": "OranjeBTC",
+      "btc": 3950,
+      "asOfDate": "2026-10-04",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "BTGO",
+      "name": "BitGo Holdings",
+      "btc": 3854,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "ADE",
+      "name": "Bitcoin Group SE",
+      "btc": 3605,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "ALCPB",
+      "name": "Capital B",
+      "btc": 3538,
+      "asOfDate": "2026-09-28",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "EMPD",
+      "name": "Empery Digital",
+      "btc": 2914,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "DDC",
+      "name": "DDC Enterprise Limited",
+      "btc": 2899,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "IOND",
+      "name": "Ionic Digital",
+      "btc": 2882,
+      "asOfDate": "2026-09-12",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "SWC",
+      "name": "The Smarter Web Company PLC",
+      "btc": 2747,
+      "asOfDate": "2026-09-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "ZBAO",
+      "name": "Zhibao Technology Inc",
+      "btc": 2380,
+      "asOfDate": "2026-08-17",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "KEEL",
+      "name": "Keel Infrastructure Corp.",
+      "btc": 1861,
+      "asOfDate": "2026-08-07",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "VIRT",
+      "name": "Virtu Financial",
+      "btc": 1800,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "3659",
+      "name": "NEXON Co., Ltd.",
+      "btc": 1717,
+      "asOfDate": "2021-04-28",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "FUFU",
+      "name": "BitFuFu Inc.",
+      "btc": 1373,
+      "asOfDate": "2026-08-31",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "NEDSE",
+      "name": "Treasury",
+      "btc": 1111,
+      "asOfDate": "2025-09-18",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "CANG",
+      "name": "Cango Inc.",
+      "btc": 1056,
+      "asOfDate": "2026-06-30",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "ZOOZ",
+      "name": "ZOOZ Strategy Ltd.",
+      "btc": 1047,
+      "asOfDate": "2026-08-23",
+      "source": "site_production_seed"
+    },
+    {
+      "ticker": "NA",
+      "name": "Nano Labs",
+      "btc": 1000,
+      "asOfDate": "2025-06-25",
+      "source": "site_production_seed"
+    }
+  ]
+}
