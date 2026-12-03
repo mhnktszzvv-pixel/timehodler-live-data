@@ -1,6 +1,6 @@
 {
   "schema": "timehodler_health_v1",
-  "generatedAtUtc": "2026-12-02T23:55:03.410Z",
+  "generatedAtUtc": "2026-12-03T00:08:10.759Z",
   "seeded": true,
   "feeds": {
     "etf-holdings": {
@@ -46,9 +46,10 @@
       "note": "monthly gate: checked <30d ago, no re-check"
     },
     "top-holders": {
-      "status": "stale",
-      "lastCheckUtc": "2026-12-03T00:00:00Z",
-      "note": "seeded; awaiting first fetcher run"
+      "status": "ok",
+      "lastCheckUtc": "2026-12-03T00:08:10.759Z",
+      "lastSuccessUtc": "2026-12-03T00:08:10.759Z",
+      "asOfDate": "2026-12-03"
     }
   }
 }
