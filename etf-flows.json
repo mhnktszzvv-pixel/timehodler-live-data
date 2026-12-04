@@ -1,8 +1,8 @@
 {
   "schema": "timehodler_etf_flows_v1",
-  "generatedAtUtc": "2026-12-04T02:45:05.537Z",
-  "source": "bitbo",
-  "sourceName": "Bitbo",
+  "generatedAtUtc": "2026-12-04T04:33:56.000Z",
+  "source": "tftc",
+  "sourceName": "TFTC (Farside mirror)",
   "asOfDate": "2026-12-02",
   "flows": [
     {
@@ -27,9 +27,9 @@
     {
       "date": "2026-12-02",
       "perFund": {
-        "IBIT": 192.5,
-        "FBTC": -14.6,
-        "BITB": 0,
+        "IBIT": 221.5,
+        "FBTC": -16.9,
+        "BITB": -6.5,
         "ARKB": 0,
         "BTCO": 0,
         "EZBC": 0,
@@ -38,10 +38,10 @@
         "BTCW": 0,
         "MSBT": 0,
         "GBTC": 0,
-        "BTC": 0
+        "BTC": -7.9
       },
-      "totalUsdMillions": 177.9,
-      "source": "bitbo"
+      "totalUsdMillions": 190.2,
+      "source": "tftc"
     }
   ]
 }
