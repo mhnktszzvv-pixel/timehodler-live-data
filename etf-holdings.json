@@ -1,58 +1,58 @@
 {
   "schema": "timehodler_etf_holdings_v1",
-  "generatedAtUtc": "2026-12-03T02:45:01.796Z",
+  "generatedAtUtc": "2026-12-04T02:45:03.343Z",
   "source": "bitbo_us_etfs",
   "sourceName": "Bitbo US Bitcoin ETF AUM Tracker",
-  "asOfDate": "2026-12-01",
-  "totalBtc": 1186885.4,
+  "asOfDate": "2026-12-03",
+  "totalBtc": 1185174.8,
   "funds": {
     "IBIT": {
-      "btc": 731615.2,
-      "asOfDate": "2026-12-01"
+      "btc": 728740.6,
+      "asOfDate": "2026-12-03"
     },
     "FBTC": {
-      "btc": 168918.5,
-      "asOfDate": "2026-12-01"
+      "btc": 168947.7,
+      "asOfDate": "2026-12-03"
     },
     "BITB": {
-      "btc": 34798.2,
-      "asOfDate": "2026-12-01"
+      "btc": 34689.7,
+      "asOfDate": "2026-12-03"
     },
     "ARKB": {
-      "btc": 26514.5,
-      "asOfDate": "2026-12-01"
+      "btc": 26509.5,
+      "asOfDate": "2026-12-03"
     },
     "BTCO": {
-      "btc": 4951.1,
-      "asOfDate": "2026-12-01"
+      "btc": 4949.9,
+      "asOfDate": "2026-12-03"
     },
     "EZBC": {
       "btc": 5341.6,
-      "asOfDate": "2026-12-01"
+      "asOfDate": "2026-12-03"
     },
     "BRRR": {
-      "btc": 5662.6,
-      "asOfDate": "2026-12-01"
+      "btc": 5662.5,
+      "asOfDate": "2026-12-03"
     },
     "HODL": {
-      "btc": 14074.9,
-      "asOfDate": "2026-12-01"
+      "btc": 14074.8,
+      "asOfDate": "2026-12-03"
     },
     "BTCW": {
       "btc": 2012,
-      "asOfDate": "2026-12-01"
+      "asOfDate": "2026-12-03"
     },
     "MSBT": {
       "btc": 12625.1,
-      "asOfDate": "2026-12-01"
+      "asOfDate": "2026-12-03"
     },
     "GBTC": {
-      "btc": 120522.1,
-      "asOfDate": "2026-12-01"
+      "btc": 121210.8,
+      "asOfDate": "2026-12-03"
     },
     "BTC": {
-      "btc": 59849.6,
-      "asOfDate": "2026-12-01"
+      "btc": 60410.6,
+      "asOfDate": "2026-12-03"
     }
   }
 }
