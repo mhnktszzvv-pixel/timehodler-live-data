@@ -1,13 +1,13 @@
 {
   "schema": "timehodler_live_snapshot_v1",
-  "generatedAtUtc": "2026-12-29T20:24:31Z",
+  "generatedAtUtc": "2026-12-29T20:39:52Z",
   "publisher": "launchd:com.timehodler.live-snapshot-15m",
   "btc": {
-    "usd": 47917.0,
-    "marketCapUsd": 964306839809.1937,
+    "usd": 47894.0,
+    "marketCapUsd": 963681261840.3313,
     "source": "coingecko_simple_price",
-    "asOfUtc": "2026-12-29T20:22:58Z",
-    "fetchedAtUtc": "2026-12-29T20:24:16Z",
+    "asOfUtc": "2026-12-29T20:38:54Z",
+    "fetchedAtUtc": "2026-12-29T20:39:44Z",
     "status": "Estimated"
   },
   "cycle": {
@@ -30,9 +30,9 @@
     "sigmaResid": 0.302,
     "alpha": 5.644,
     "interceptC": -16.346476141033296,
-    "zScore": -1.6764250460653636,
-    "ratio": 0.3116876797991752,
-    "vsTrendPct": -68.83123202008248,
+    "zScore": -1.6771154763541094,
+    "ratio": 0.3115380707536302,
+    "vsTrendPct": -68.84619292463698,
     "asOfDate": "2026-12-29",
     "levelAsOf": "2026-12-01",
     "bandMinus2Usd": 38262.2,
@@ -44,9 +44,9 @@
   },
   "wma200": {
     "wmaUsd": 68217.61,
-    "ratio": 0.702413936811917,
+    "ratio": 0.7020767804676827,
     "ratioDisplay": "0.702",
-    "vsWmaPct": -29.7586063188083,
+    "vsWmaPct": -29.792321953231728,
     "weekEnd": "2026-11-29",
     "levelAsOf": "2026-12-01",
     "asOfDate": "2026-12-29",
@@ -59,7 +59,7 @@
     "asOfDate": "2026-12-28",
     "source": "axel_adler_jr_cvdd_page_woo_converted",
     "sourceName": "Willy Woo CVDD (converted from Axel Adler Jr. page)",
-    "spotMinusCvddUsd": 3786.0,
+    "spotMinusCvddUsd": 3763.0,
     "status": "Estimated",
     "note": "Latest published Woo-original tip. Not recomputed from CDD."
   },
@@ -68,46 +68,46 @@
     "asOfDate": "2026-11-27",
     "source": "bitbo_us_etfs",
     "sourceName": "Bitbo US Bitcoin ETF AUM Tracker",
-    "holdingsUsd": 57251533477.1,
+    "holdingsUsd": 57224052932.200005,
     "holdingsUsdStatus": "Estimated",
     "flows": {
       "asOfDate": "2026-12-28",
       "dailyNetFlowUsd": 147869616,
       "dailyNetFlowUsdMillions": 147.9,
-      "dailyNetFlowBtc": 3086,
-      "btcPriceUsdUsed": 47917,
+      "dailyNetFlowBtc": 3087.4,
+      "btcPriceUsdUsed": 47894,
       "status": "settled",
       "sourceName": "TFTC Bitcoin ETF Flows (SoSoValue)"
     },
     "note": "Holdings from the existing Bitbo fetch. USD value = holdings \u00d7 live BTC. Flow BTC stays on the settled-day close."
   },
   "digitalCredit": {
-    "btcUsd": 47917.0,
+    "btcUsd": 47894.0,
     "quoteStatus": "delayed",
-    "asOfUtc": "2026-12-29T20:23:37.000Z",
+    "asOfUtc": "2026-12-29T20:39:05.000Z",
     "source": "finnhub_quote",
     "quotes": [
       {
         "ticker": "STRC",
-        "priceUsd": 98.89,
+        "priceUsd": 98.92,
         "previousCloseUsd": 98.66,
-        "asOfUtc": "2026-12-29T20:23:37.000Z",
+        "asOfUtc": "2026-12-29T20:39:05.000Z",
         "quoteStatus": "delayed",
         "source": "finnhub_quote"
       },
       {
         "ticker": "SATA",
-        "priceUsd": 83.35,
+        "priceUsd": 83.32,
         "previousCloseUsd": 83.64,
-        "asOfUtc": "2026-12-29T20:20:02.000Z",
+        "asOfUtc": "2026-12-29T20:39:18.000Z",
         "quoteStatus": "delayed",
         "source": "finnhub_quote"
       },
       {
         "ticker": "SATS",
-        "priceUsd": 82.53,
+        "priceUsd": 82.47,
         "previousCloseUsd": 82.69,
-        "asOfUtc": "2026-12-29T20:18:00.000Z",
+        "asOfUtc": "2026-12-29T20:38:07.000Z",
         "quoteStatus": "delayed",
         "source": "finnhub_quote"
       }
